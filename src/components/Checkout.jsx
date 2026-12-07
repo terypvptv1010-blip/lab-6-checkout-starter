@@ -171,7 +171,7 @@ function handleChange(e) {
               ມາຮັບເອງທີ່ຮ້ານ (ຟຣີ)
             </label>
 
-            <label class="choice">
+            <label className="choice">
               <input
                 type="radio"
                 name="delivery"
