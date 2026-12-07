@@ -78,7 +78,7 @@ function handleChange(e) {
     e.preventDefault();
     // TODO (Checkpoint 3 and 4)
     setSubmitted(true);
-    if(Object)
+    if(Object.key(validate(formData)).length === 0)
     onPlaceOrder(formData);
     
   }
