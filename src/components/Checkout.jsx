@@ -160,7 +160,7 @@ function handleChange(e) {
 
           <fieldset className="field">
             <legend>ການຮັບສິນຄ້າ</legend>
-            <label class="choice">
+            <label className="choice">
               <input
                 type="radio"
                 name="delivery"
