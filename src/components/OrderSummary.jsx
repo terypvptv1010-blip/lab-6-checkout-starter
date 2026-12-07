@@ -37,8 +37,9 @@ function OrderSummary({ order, onBackToShop }) {
       </>
       )}
       <dt>ແຂວງ</dt><dd>{province}</dd>
-      <dt>ການຮັບສິນຄ້າ:</dt><dd>{delivery}</dd>
-      <dt>ວິທີຊຳລະ</dt><dd>{payment}</dd>
+      <dt>ການຮັບສິນຄ້າ:</dt><dd>{order.customer.delivery === "pickup"
+        ? "ຮັບສິນຄ້າທີ່ຮ້ານ" : "ສົ່ງໄປທີ່ບ້ານ"}</dd>
+      <dt>ວິທີຊຳລະ</dt><dd>{order.customer.payment === "ສົດ" ? "ສົດ" : "ເງິນໂອນ"}</dd>
 
       </div>
       <div className="total">
